@@ -94,6 +94,48 @@
   }
 }
   </style>
+/* Ảnh thêm vào portfolio sẽ tự thu nhỏ theo chiều rộng vùng chứa */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Máy tính: đoạn văn bên trái, ảnh bên phải */
+.gioi-thieu {
+  width: min(1120px, 88%);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+}
+
+.gioi-thieu > * {
+  min-width: 0;
+}
+
+/* Khung cao theo ảnh thật, kể cả khi đổi sang ảnh vuông hoặc ảnh dọc */
+.gioi-thieu-anh {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+}
+
+.gioi-thieu-anh img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Điện thoại: chữ ở trên, ảnh ở dưới, hai bên thẳng hàng */
+@media (max-width: 700px) {
+  .gioi-thieu {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding-block: 32px;
+  }
+} 
 </head>
 <body>
   <header><strong>Phương Bình.</strong><span>Portfolio</span></header>
