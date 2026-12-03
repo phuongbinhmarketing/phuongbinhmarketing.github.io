@@ -20,7 +20,7 @@
     }
 
     .container {
-      width: min(1120px, 88%);
+      width: min(1120px, 90%);
       margin-inline: auto;
     }
 
@@ -30,31 +30,27 @@
       height: auto;
     }
 
-    header {
+    .site-header {
       display: flex;
-      justify-content: space-between;
       align-items: center;
-      padding-block: 24px;
+      justify-content: space-between;
+      padding-block: 20px;
       border-bottom: 1px solid #c9c8c2;
     }
 
     .hero,
     .intro {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
       align-items: center;
-      gap: clamp(24px, 5vw, 64px);
-    }
-
-    .hero {
-      min-height: 76vh;
-      padding-block: 48px;
+      padding-block: 36px;
     }
 
     .hero h1 {
       margin: 0;
-      font-size: clamp(4rem, 8vw, 8rem);
-      line-height: 1.06;
+      font-size: clamp(3.5rem, 9vw, 7.5rem);
+      line-height: 1.05;
       letter-spacing: -0.06em;
     }
 
@@ -63,30 +59,30 @@
     }
 
     .hero p {
-      margin: 16px 0 0;
-      font-size: clamp(1.1rem, 2vw, 1.5rem);
+      margin: 12px 0 0;
+      font-size: clamp(1rem, 2vw, 1.4rem);
     }
 
     .monogram {
       display: grid;
       place-items: center;
-      justify-self: end;
-      width: min(100%, 460px);
+      justify-self: center;
+      width: min(60%, 220px);
       aspect-ratio: 1;
       border-radius: 50%;
       background: #ffd04a;
-      font-size: clamp(4rem, 10vw, 9rem);
+      font-size: clamp(3.5rem, 9vw, 8rem);
       font-weight: 700;
+      line-height: 1;
       letter-spacing: -0.06em;
     }
 
     .intro {
-      padding-block: clamp(32px, 6vw, 72px);
       border-top: 1px solid #c9c8c2;
     }
 
     .intro h2 {
-      margin: 0 0 16px;
+      margin: 0 0 14px;
       font-size: clamp(2rem, 4vw, 3.5rem);
       line-height: 1.15;
       letter-spacing: -0.04em;
@@ -95,7 +91,7 @@
     .intro p {
       margin: 0;
       color: #454545;
-      font-size: 1.1rem;
+      font-size: 1.0625rem;
       line-height: 1.7;
     }
 
@@ -104,28 +100,28 @@
       border-radius: 16px;
     }
 
-    @media (max-width: 700px) {
+    @media (min-width: 701px) {
       .hero,
       .intro {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 24px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(32px, 5vw, 72px);
+        padding-block: 64px;
       }
 
       .hero {
-        min-height: auto;
-        padding-block: 36px;
+        min-height: 72vh;
       }
 
       .monogram {
-        width: min(60%, 240px);
-        justify-self: center;
+        width: min(100%, 460px);
+        justify-self: end;
       }
     }
   </style>
 </head>
 
 <body>
-  <header class="container">
+  <header class="site-header container">
     <strong>Phương Bình.</strong>
     <span>Portfolio</span>
   </header>
@@ -147,7 +143,8 @@
           sản phẩm và triển khai các chương trình livestream cho Fuji House và Inochi.
         </p>
       </div>
-      <img src="gioi_thieu.png" alt="Bộ sưu tập bình giữ nhiệt cá nhân hóa của Fuji House">
+
+      <img src="gioi_thieu.png" alt="Các mẫu bình giữ nhiệt cá nhân hóa của Fuji House">
     </section>
   </main>
 </body>
