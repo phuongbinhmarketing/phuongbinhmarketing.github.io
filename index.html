@@ -4,164 +4,151 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Phương Bình | Marketing Portfolio</title>
+  <meta name="description" content="Portfolio của Phương Bình về vận hành website, nội dung sản phẩm và livestream cho Fuji House và Inochi.">
+
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
+
     body {
       margin: 0;
       background: #f6f5ef;
       color: #191b20;
       font-family: Arial, sans-serif;
+      line-height: 1.5;
     }
-    header, main { width: min(1120px, 88%); margin: auto; }
+
+    .container {
+      width: min(1120px, 88%);
+      margin-inline: auto;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
     header {
       display: flex;
       justify-content: space-between;
-      padding: 26px 0;
+      align-items: center;
+      padding-block: 24px;
       border-bottom: 1px solid #c9c8c2;
     }
-    main {
-      min-height: 76vh;
+
+    .hero,
+    .intro {
       display: grid;
-      grid-template-columns: 1.2fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       align-items: center;
-      gap: 6vw;
-      padding: 48px 0;
+      gap: clamp(24px, 5vw, 64px);
     }
-    h1 {
+
+    .hero {
+      min-height: 76vh;
+      padding-block: 48px;
+    }
+
+    .hero h1 {
       margin: 0;
       font-size: clamp(4rem, 8vw, 8rem);
-      letter-spacing: -.06em;
-      line-height: 1.08;
+      line-height: 1.06;
+      letter-spacing: -0.06em;
     }
-    h1 span { color: #344bce; }
-    p { font-size: 1.4rem; }
+
+    .hero h1 span {
+      color: #344bce;
+    }
+
+    .hero p {
+      margin: 16px 0 0;
+      font-size: clamp(1.1rem, 2vw, 1.5rem);
+    }
+
     .monogram {
       display: grid;
       place-items: center;
+      justify-self: end;
+      width: min(100%, 460px);
       aspect-ratio: 1;
       border-radius: 50%;
       background: #ffd04a;
-      font-size: clamp(5rem, 10vw, 10rem);
-      font-weight: bold;
-      letter-spacing: -.07em;
+      font-size: clamp(4rem, 10vw, 9rem);
+      font-weight: 700;
+      letter-spacing: -0.06em;
     }
+
+    .intro {
+      padding-block: clamp(32px, 6vw, 72px);
+      border-top: 1px solid #c9c8c2;
+    }
+
+    .intro h2 {
+      margin: 0 0 16px;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      line-height: 1.15;
+      letter-spacing: -0.04em;
+    }
+
+    .intro p {
+      margin: 0;
+      color: #454545;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .intro img {
+      width: 100%;
+      border-radius: 16px;
+    }
+
     @media (max-width: 700px) {
-      main { grid-template-columns: 1fr; gap: 28px; }
-      .monogram { width: min(65vw, 280px); justify-self: end; }
+      .hero,
+      .intro {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding-block: 36px;
+      }
+
+      .monogram {
+        width: min(60%, 240px);
+        justify-self: center;
+      }
     }
- .gioi-thieu {
-  width: min(1120px, 88%);
-  margin: 0 auto;
-  padding: 64px 0;
-  border-top: 1px solid #c9c8c2;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  gap: clamp(24px, 6vw, 80px);
-}
-
-.gioi-thieu h2 {
-  margin: 0 0 20px;
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  letter-spacing: -0.04em;
-}
-
-.gioi-thieu p {
-  margin: 0;
-  font-size: 1.1rem;
-  line-height: 1.7;
-  color: #454545;
-}
-
-.gioi-thieu-anh {
-  aspect-ratio: 4 / 3;
-  overflow: hidden;
-  border-radius: 20px;
-  background: #e9e7de;
-}
-
-.gioi-thieu-anh img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
-@media (max-width: 700px) {
-  .gioi-thieu {
-    grid-template-columns: 1fr;
-    padding: 36px 0;
-  }
-}
   </style>
-/* Ảnh thêm vào portfolio sẽ tự thu nhỏ theo chiều rộng vùng chứa */
-img {
-  max-width: 100%;
-  height: auto;
-}
-
-/* Máy tính: đoạn văn bên trái, ảnh bên phải */
-.gioi-thieu {
-  width: min(1120px, 88%);
-  margin-inline: auto;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: center;
-  gap: clamp(24px, 5vw, 64px);
-}
-
-.gioi-thieu > * {
-  min-width: 0;
-}
-
-/* Khung cao theo ảnh thật, kể cả khi đổi sang ảnh vuông hoặc ảnh dọc */
-.gioi-thieu-anh {
-  width: 100%;
-  height: auto;
-  aspect-ratio: auto;
-}
-
-.gioi-thieu-anh img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-}
-
-/* Điện thoại: chữ ở trên, ảnh ở dưới, hai bên thẳng hàng */
-@media (max-width: 700px) {
-  .gioi-thieu {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 20px;
-    padding-block: 32px;
-  }
-} 
 </head>
+
 <body>
-  <header><strong>Phương Bình.</strong><span>Portfolio</span></header>
-  <main>
-    <div>
-      <h1>Phương<br>Bình<span>.</span></h1>
-      <p>Marketing Portfolio</p>
-    </div>
-    <div class="monogram" aria-hidden="true">PB</div>
+  <header class="container">
+    <strong>Phương Bình.</strong>
+    <span>Portfolio</span>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-labelledby="ten">
+      <div>
+        <h1 id="ten">Phương<br>Bình<span>.</span></h1>
+        <p>Marketing Portfolio</p>
+      </div>
+      <div class="monogram" aria-hidden="true">PB</div>
+    </section>
+
+    <section class="intro" id="gioi-thieu" aria-labelledby="tieu-de-gioi-thieu">
+      <div>
+        <h2 id="tieu-de-gioi-thieu">Giới thiệu</h2>
+        <p>
+          Tôi là Phương Bình. Tôi phụ trách vận hành website, xây dựng nội dung
+          sản phẩm và triển khai các chương trình livestream cho Fuji House và Inochi.
+        </p>
+      </div>
+      <img src="gioi_thieu.png" alt="Bộ sưu tập bình giữ nhiệt cá nhân hóa của Fuji House">
+    </section>
   </main>
-<section class="gioi-thieu" aria-labelledby="tieu-de-gioi-thieu">
-  <div class="gioi-thieu-chu">
-    <h2 id="tieu-de-gioi-thieu">Giới thiệu</h2>
-
-    <p>
-       Tôi là Phương Bình. Tôi phụ trách vận hành website, xây dựng nội dung sản phẩm
-  và triển khai các chương trình livestream cho Fuji House và Inochi.
-    </p>
-  </div>
-
-  <div class="gioi_thieu_anh">
-    <img src="gioi_thieu.png" alt="Ảnh giới thiệu của Phương Bình">
-  </div>
-</section>
-
-
-  
 </body>
 </html>
