@@ -49,6 +49,50 @@
       main { grid-template-columns: 1fr; gap: 28px; }
       .monogram { width: min(65vw, 280px); justify-self: end; }
     }
+ .gioi-thieu {
+  width: min(1120px, 88%);
+  margin: 0 auto;
+  padding: 64px 0;
+  border-top: 1px solid #c9c8c2;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: clamp(24px, 6vw, 80px);
+}
+
+.gioi-thieu h2 {
+  margin: 0 0 20px;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  letter-spacing: -0.04em;
+}
+
+.gioi-thieu p {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #454545;
+}
+
+.gioi-thieu-anh {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e9e7de;
+}
+
+.gioi-thieu-anh img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 700px) {
+  .gioi-thieu {
+    grid-template-columns: 1fr;
+    padding: 36px 0;
+  }
+}
   </style>
 </head>
 <body>
@@ -60,5 +104,22 @@
     </div>
     <div class="monogram" aria-hidden="true">PB</div>
   </main>
+<section class="gioi-thieu" aria-labelledby="tieu-de-gioi-thieu">
+  <div class="gioi-thieu-chu">
+    <h2 id="tieu-de-gioi-thieu">Giới thiệu</h2>
+
+    <p>
+      Viết đoạn giới thiệu của bạn tại đây.
+      Bạn có thể thay toàn bộ đoạn này bằng nội dung của mình.
+    </p>
+  </div>
+
+  <div class="gioi-thieu-anh">
+    <img src="gioi-thieu.jpg" alt="Ảnh giới thiệu của Phương Bình">
+  </div>
+</section>
+
+
+  
 </body>
 </html>
