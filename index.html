@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phương Bình | Marketing Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f6f5ef;
+      color: #191b20;
+      font-family: Arial, sans-serif;
+    }
+    header, main { width: min(1120px, 88%); margin: auto; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      padding: 26px 0;
+      border-bottom: 1px solid #c9c8c2;
+    }
+    main {
+      min-height: 76vh;
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 6vw;
+      padding: 48px 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(4rem, 8vw, 8rem);
+      letter-spacing: -.06em;
+      line-height: 1.08;
+    }
+    h1 span { color: #344bce; }
+    p { font-size: 1.4rem; }
+    .monogram {
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: #ffd04a;
+      font-size: clamp(5rem, 10vw, 10rem);
+      font-weight: bold;
+      letter-spacing: -.07em;
+    }
+    @media (max-width: 700px) {
+      main { grid-template-columns: 1fr; gap: 28px; }
+      .monogram { width: min(65vw, 280px); justify-self: end; }
+    }
+  </style>
+</head>
+<body>
+  <header><strong>Phương Bình.</strong><span>Portfolio</span></header>
+  <main>
+    <div>
+      <h1>Phương<br>Bình<span>.</span></h1>
+      <p>Marketing Portfolio</p>
+    </div>
+    <div class="monogram" aria-hidden="true">PB</div>
+  </main>
+</body>
+</html>
