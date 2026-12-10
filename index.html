@@ -1,151 +1,62 @@
 <!doctype html>
-<html lang="vi">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Phương Bình | Marketing Portfolio</title>
-  <meta name="description" content="Portfolio của Phương Bình về vận hành website, nội dung sản phẩm và livestream cho Fuji House và Inochi.">
-
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: #f6f5ef;
-      color: #191b20;
-      font-family: Arial, sans-serif;
-      line-height: 1.5;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin-inline: auto;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    .site-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-block: 20px;
-      border-bottom: 1px solid #c9c8c2;
-    }
-
-    .hero,
-    .intro {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr);
-      gap: 24px;
-      align-items: center;
-      padding-block: 36px;
-    }
-
-    .hero h1 {
-      margin: 0;
-      font-size: clamp(3.5rem, 9vw, 7.5rem);
-      line-height: 1.05;
-      letter-spacing: -0.06em;
-    }
-
-    .hero h1 span {
-      color: #344bce;
-    }
-
-    .hero p {
-      margin: 12px 0 0;
-      font-size: clamp(1rem, 2vw, 1.4rem);
-    }
-
-    .monogram {
-      display: grid;
-      place-items: center;
-      justify-self: center;
-      width: min(60%, 220px);
-      aspect-ratio: 1;
-      border-radius: 50%;
-      background: #ffd04a;
-      font-size: clamp(3.5rem, 9vw, 8rem);
-      font-weight: 700;
-      line-height: 1;
-      letter-spacing: -0.06em;
-    }
-
-    .intro {
-      border-top: 1px solid #c9c8c2;
-    }
-
-    .intro h2 {
-      margin: 0 0 14px;
-      font-size: clamp(2rem, 4vw, 3.5rem);
-      line-height: 1.15;
-      letter-spacing: -0.04em;
-    }
-
-    .intro p {
-      margin: 0;
-      color: #454545;
-      font-size: 1.0625rem;
-      line-height: 1.7;
-    }
-
-    .intro img {
-      width: 100%;
-      border-radius: 16px;
-    }
-
-    @media (min-width: 701px) {
-      .hero,
-      .intro {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: clamp(32px, 5vw, 72px);
-        padding-block: 64px;
-      }
-
-      .hero {
-        min-height: 72vh;
-      }
-
-      .monogram {
-        width: min(100%, 460px);
-        justify-self: end;
-      }
-    }
-  </style>
-</head>
-
-<body>
-  <header class="site-header container">
-    <strong>Phương Bình.</strong>
-    <span>Portfolio</span>
-  </header>
-
-  <main class="container">
-    <section class="hero" aria-labelledby="ten">
-      <div>
-        <h1 id="ten">Phương<br>Bình<span>.</span></h1>
-        <p>Marketing Portfolio</p>
-      </div>
-      <div class="monogram" aria-hidden="true">PB</div>
-    </section>
-
-    <section class="intro" id="gioi-thieu" aria-labelledby="tieu-de-gioi-thieu">
-      <div>
-        <h2 id="tieu-de-gioi-thieu">Giới thiệu</h2>
-        <p>
-          Tôi là Phương Bình. Tôi phụ trách vận hành website, xây dựng nội dung
-          sản phẩm và triển khai các chương trình livestream cho Fuji House và Inochi.
-        </p>
-      </div>
-
-      <img src="gioi_thieu.png" alt="Các mẫu bình giữ nhiệt cá nhân hóa của Fuji House">
-    </section>
-  </main>
-</body>
-</html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phương Bình · Marketing Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,700;1,700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#123662;--blue:#2a74c8;--paper:#f4faff;--serif:'Playfair Display',Georgia,serif;--script:'Dancing Script',cursive;--shadow:0 14px 35px #264e7d25}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:96px}body{margin:0;color:var(--ink);font:500 16px/1.6 'Quicksand',Arial,sans-serif;background:var(--paper)}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #174b87;outline-offset:3px}
+.sky{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse at 39% 49%,#fbfdff 1%,transparent 50%),radial-gradient(ellipse at 55% 90%,#a8d5ee,transparent 58%),linear-gradient(117deg,#deecf8,#cfdef2 62%,#acc5ef)}
+.wrap{width:min(1050px,92%);margin-inline:auto}
+.bar{position:sticky;top:10px;z-index:4;margin-top:12px;display:flex;align-items:center;gap:12px;padding:10px 14px 10px 20px;border:1px solid white;border-radius:44px;background:#f8fbffed;box-shadow:var(--shadow)}
+.brand,.greeting{font:700 24px var(--script);color:var(--blue)}.brand{white-space:nowrap}.brand small{font:18px sans-serif}.links{display:flex;gap:clamp(10px,2vw,30px);margin:auto;font-size:14px;font-weight:700}.links a:hover{color:var(--blue)}.pill,.button{border:1px solid #bedfff;border-radius:40px;background:white;font-weight:700}.pill{display:inline-flex;padding:2px;background:#e6f3ff}.pill button{border:0;background:transparent;padding:6px 8px;border-radius:30px;font-size:12px;font-weight:700}.pill [aria-pressed=true]{color:white;background:#194d83}.button{display:inline-block;padding:11px 19px;font-size:14px}.primary{background:linear-gradient(130deg,#72bafa,#2973c5);color:white;border-color:transparent;box-shadow:0 7px 16px #276eb447}.menu{display:none}
+.hero{position:relative;display:grid;grid-template-columns:1.12fr 1fr;align-items:center;gap:30px;min-height:clamp(560px,69vh,740px);padding-block:40px}.greeting{font-size:30px;margin:0}h1{font:700 clamp(60px,5.4vw,92px)/.98 var(--serif);letter-spacing:-.04em;margin:10px 0 18px}h1 em{color:var(--blue)}.intro{max-width:490px;margin:0 0 20px;font-size:17px}.chips,.actions{display:flex;flex-wrap:wrap;gap:8px}.chips span,.tag{background:#fff;border:1px solid #c6e2ff;border-radius:22px;padding:5px 12px;font-size:13px;font-weight:700}.actions{margin-top:23px}
+.art{position:relative;width:100%;aspect-ratio:4/5;max-height:550px;align-self:end;isolation:isolate}.disc,.orbit{position:absolute;border-radius:50%;inset:17% 6% 4%;background:radial-gradient(circle at 38% 24%,#f4fcff,#c2e3fd 55%,#97c3ec);box-shadow:inset 0 0 0 12px #ffffff45,var(--shadow)}.orbit{inset:14% 4% 5%;border:1px dashed #83afe1;background:none;box-shadow:none;transform:rotate(-16deg)}.orbit:after{content:"";position:absolute;left:8%;top:17%;width:13px;height:13px;border-radius:50%;background:white;border:3px solid #a3c9ef}.portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:bottom;z-index:1}.initials{position:absolute;inset:0;display:grid;place-items:center;padding-top:7%;font:italic 700 clamp(90px,10vw,150px) var(--serif);color:#286aa7;text-shadow:0 3px white}
+.tag{position:absolute;z-index:2;border:0;border-radius:16px;padding:9px 13px;box-shadow:0 5px 20px #527a9f15;animation:float 5s ease-in-out infinite}.tag:after{position:absolute;content:"";bottom:-7px;left:22px;border:8px solid transparent;border-top-color:white;border-bottom:0}.tag.a{top:18%;left:0}.tag.b{top:46%;right:0;animation-delay:-2s}.tag.c{bottom:15%;left:0;animation-delay:-3s}
+.cloud{position:absolute;pointer-events:none;background:white;width:112px;height:28px;border-radius:60px;filter:drop-shadow(0 10px 12px #7192b31a)}.cloud:before,.cloud:after{content:"";position:absolute;background:inherit;border-radius:50%}.cloud:before{width:50%;height:185%;left:19%;bottom:15%}.cloud:after{width:40%;height:135%;right:10%;bottom:10%}.art .cloud{z-index:3;bottom:2%;left:9%;width:79%;height:8%}.sky>.cloud{z-index:-1;animation:drift 12s ease-in-out infinite alternate}.cloud.one{top:31%;left:12%}.cloud.two{bottom:18%;left:3%;scale:1.7}.cloud.three{right:3%;top:50%;scale:1.35}.sprinkles{position:absolute;inset:0;z-index:-1;pointer-events:none}.sprinkles i{position:absolute;color:#3983c9;animation:shine 3s ease-in-out infinite alternate;font-style:normal}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:22px 0 46px}.stat{text-align:center;background:#f6faffed;border:1px solid white;border-radius:24px;padding:17px 6px;box-shadow:var(--shadow)}.stat b{display:block;color:var(--blue);font:700 30px var(--serif)}.stat span{font-size:13px}
+main section{padding:48px 0;border-bottom:1px solid #d3e3ef}h2{font:700 34px var(--serif);margin:0 0 10px}main p{margin:4px 0;max-width:70ch}main a{text-decoration:underline}.mobile-links[hidden],img[hidden],.initials[hidden]{display:none}
+@keyframes drift{to{transform:translate(22px,-5px)}}@keyframes float{50%{transform:translateY(-6px)}}@keyframes shine{from{opacity:.35;transform:scale(.85)}to{opacity:.9;transform:scale(1.12)}}
+@media(max-width:860px){.links{display:none}.brand{margin-right:auto}.bar>.primary{display:none}.menu{display:block;border:0;background:none;font-size:22px}.mobile-links{position:absolute;top:calc(100% + 6px);right:0;background:white;border-radius:18px;padding:14px 22px;box-shadow:var(--shadow)}.mobile-links a{display:block;padding:6px}}
+@media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:12px;padding:40px 0 14px}.art{width:min(86%,350px);margin:auto}.intro{font-size:16px}.stats{grid-template-columns:1fr 1fr}.stat{padding:13px}.cloud.one{left:72%;top:18%}.cloud.two{scale:.75}.tag{font-size:12px}.bar{margin-top:8px}.greeting{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+</style></head><body><div class="sky" id="top">
+<div class="sprinkles" aria-hidden="true"></div><i class="cloud one"></i><i class="cloud two"></i><i class="cloud three"></i>
+<header class="bar wrap"><a class="brand" href="#top">Phương Bình <small>☁</small></a>
+<nav class="links" aria-label="Menu"><a href="#about" data-en="About me">Về mình</a><a href="#experience" data-en="Experience">Kinh nghiệm</a><a href="#activities" data-en="Activities">Hoạt động</a><a href="#proj" data-en="Projects">Dự án</a><a href="#contact" data-en="Contact">Liên hệ</a></nav>
+<div class="pill"><button aria-pressed="true" lang="vi">VI</button><button aria-pressed="false" lang="en">EN</button></div><a class="button primary" href="#proj" data-en="View projects ✦">Xem dự án ✦</a><button class="menu" aria-label="Menu" aria-controls="mobile-nav" aria-expanded="false">☰</button><nav class="mobile-links" id="mobile-nav" aria-label="Menu mobile" hidden></nav></header>
+<div class="hero wrap"><div><p class="greeting" data-en="Hello, I’m">Xin chào, mình là</p><h1>Phương<br><em>Bình</em></h1><p class="intro" data-en="I manage websites, create product content and run livestream campaigns for Fuji House and Inochi.">Mình phụ trách <strong>vận hành website</strong>, xây dựng nội dung sản phẩm và triển khai các chương trình livestream cho Fuji House và Inochi.</p>
+<div class="chips"><span>🛍 Shopify</span><span data-en="✍ Product content">✍ Nội dung sản phẩm</span><span>🎥 Livestream</span><span>📊 Digital Marketing</span></div><div class="actions"><a class="button primary" href="#proj" data-en="View projects">Xem dự án</a><a class="button" href="#about" data-en="About me ↓">Về mình ↓</a></div></div>
+<div class="art"><div class="disc"></div><div class="orbit"></div><span class="initials" aria-hidden="true">PB</span><img class="portrait" src="chan-dung.png" alt="Phương Bình" hidden><span class="tag a">Shopify ✨</span><span class="tag b">Livestream</span><span class="tag c">Digital Marketing ☁</span><i class="cloud"></i></div></div>
+<div class="stats wrap"><div class="stat"><b>2</b><span data-en="Brands featured">Thương hiệu trong portfolio</span></div><div class="stat"><b>3</b><span data-en="Mega Live channels · Dec 8">Kênh Mega Live 8/12</span></div><div class="stat"><b>8</b><span data-en="Scheduled hours · Nov 20 Mega Live">Giờ theo lịch Mega Live 20/11</span></div><div class="stat"><b>2</b><span data-en="Featured projects">Dự án tiêu biểu</span></div></div></div>
+<main class="wrap"><section id="about"><h2 data-en="About me">Về mình</h2><p data-en="My work connects product storytelling, e-commerce and livestreams.">Mình làm nội dung sản phẩm, vận hành website bán hàng và triển khai livestream.</p></section>
+<section id="experience"><h2 data-en="Experience">Kinh nghiệm</h2><p data-en="At Fuji House, I manage the Shopify store and content for personalized drinkware.">Tại Fuji House, mình phụ trách website Shopify và nội dung cho dòng bình giữ nhiệt khắc tên.</p></section>
+<section id="activities"><h2 data-en="Activities">Hoạt động</h2><p data-en="I help run Inochi livestream campaigns and track confirmed orders after each session.">Mình triển khai các chương trình livestream Inochi và theo dõi số đơn xác nhận sau mỗi phiên.</p></section>
+<section id="proj"><h2 data-en="Projects">Dự án</h2><p><strong>Website Fuji House</strong> · <a href="https://fujihouse.vn" data-en="Visit the store">Xem website</a></p><p><strong>Mega Live Inochi</strong> · <span data-en="Campaign content and livestream operations.">Nội dung chương trình và vận hành phiên live.</span></p></section>
+<section id="contact"><h2 data-en="Contact">Liên hệ</h2><a href="https://github.com/phuongbinhmarketing" data-en="My GitHub profile">Hồ sơ GitHub của mình</a></section></main>
+<script>
+const portrait = document.querySelector('.portrait');
+function showPortrait(){if(portrait.naturalWidth){portrait.hidden=false;document.querySelector('.initials').hidden=true}}
+portrait.addEventListener('load',showPortrait);showPortrait();
+const menu=document.querySelector('.menu'), mobile=document.querySelector('.mobile-links');
+mobile.innerHTML=document.querySelector('.links').innerHTML;
+function toggleMenu(open){mobile.hidden=!open;menu.setAttribute('aria-expanded',String(open))}
+menu.onclick=()=>toggleMenu(mobile.hidden);
+mobile.onclick=()=>toggleMenu(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!mobile.hidden){toggleMenu(false);menu.focus()}});
+const phrases=[...document.querySelectorAll('[data-en]')];phrases.forEach(el=>el.dataset.vi=el.innerHTML);
+document.querySelectorAll('.pill button').forEach(btn=>btn.onclick=()=>{
+ document.documentElement.lang=btn.lang;
+ phrases.forEach(el=>{if(btn.lang==='vi')el.innerHTML=el.dataset.vi;else el.textContent=el.dataset.en});
+ document.querySelectorAll('.pill button').forEach(el=>el.setAttribute('aria-pressed',String(el===btn)));
+});
+const field=document.querySelector('.sprinkles');
+for(let i=0;i<34;i++){const star=document.createElement('i');star.textContent=i%4?'✦':'✿';star.style.cssText='left:'+((i*37+7)%99)+'%;top:'+((i*53+13)%96)+'%;font-size:'+(10+i%5*3)+'px;animation-delay:-'+i%4+'s';field.append(star)}
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(!entry.isIntersecting)return;
+ const el=entry.target,end=Number(el.textContent),start=performance.now();
+ function frame(now){const t=Math.min(1,(now-start)/850);el.textContent=Math.round(end*t);if(t<1) requestAnimationFrame(frame)}
+ requestAnimationFrame(frame);observer.unobserve(el);
+ }));document.querySelectorAll('.stat b').forEach(el=>observer.observe(el));
+}
+</script></body></html>
