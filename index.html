@@ -19,6 +19,18 @@ main section{padding:48px 0;border-bottom:1px solid #d3e3ef}h2{font:700 34px var
 @media(max-width:860px){.links{display:none}.brand{margin-right:auto}.bar>.primary{display:none}.menu{display:block;border:0;background:none;font-size:22px}.mobile-links{position:absolute;top:calc(100% + 6px);right:0;background:white;border-radius:18px;padding:14px 22px;box-shadow:var(--shadow)}.mobile-links a{display:block;padding:6px}}
 @media(max-width:680px){.hero{grid-template-columns:minmax(0,1fr);gap:12px;padding:40px 0 14px}.art{width:min(86%,350px);margin:auto}.intro{font-size:16px}.stats{grid-template-columns:1fr 1fr}.stat{padding:13px}.cloud.one{left:72%;top:18%}.cloud.two{scale:.75}.tag{font-size:12px}.bar{margin-top:8px}.greeting{font-size:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+
+/* Khối Về mình */
+.about-sky{position:relative;isolation:isolate;overflow:clip;background:radial-gradient(ellipse at 30% 42%,#f7fbff 0,transparent 52%),linear-gradient(115deg,#deecf8,#c4ddf1 64%,#adc6ec);padding:clamp(50px,6vw,95px) 0}
+.about-sky>.cloud{z-index:-1;opacity:.84;animation:drift 14s ease-in-out infinite alternate}.about-sky>.one{left:6%;top:14%}.about-sky>.two{right:2%;top:36%}
+.about-layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,70px);align-items:center}
+.photo-deck{position:relative;width:100%;aspect-ratio:1.25;max-width:440px;margin:auto}
+.polaroid{position:absolute;width:53%;margin:0;padding:2% 2% 0;border-radius:12px;background:white;box-shadow:0 14px 34px #365b842b;transform:rotate(var(--tilt));transition:transform .35s}
+.polaroid:hover{transform:translateY(-5px) rotate(var(--tilt))}.polaroid.left{--tilt:-9deg;top:12%;left:2%}.polaroid.right{--tilt:10deg;right:2%;top:20%}.polaroid.middle{--tilt:3deg;left:25%;top:2%;z-index:1}
+.print{position:relative;display:grid;place-items:center;aspect-ratio:4/5;border-radius:5px;overflow:hidden;background:linear-gradient(145deg,#deebfa,#9ecbeb);color:#235582}.print img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.print img[hidden]{display:none}.print strong{font:italic 700 clamp(45px,6vw,84px) var(--serif)}.right .print{background:repeating-linear-gradient(135deg,#f9e8df 0 15px,#ffeede 15px 30px);color:#9b4944}.right .print strong{font-size:clamp(25px,4vw,50px)}
+.polaroid figcaption{text-align:center;font:700 clamp(14px,1.2vw,19px)/1.8 var(--script);color:var(--blue)}.about-copy>.greeting{font-size:24px}.about-copy h2{margin:7px 0 16px;font:700 clamp(30px,2.8vw,46px)/1.14 var(--serif);letter-spacing:-.025em}.about-copy h2 em{color:var(--blue)}.about-copy>p{margin:0}.goals{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:22px 0 0}.goals div{border:1px solid white;border-radius:22px;background:#f6fbffed;padding:16px 18px;box-shadow:var(--shadow)}.goals dt{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#2566ac;font-weight:700}.goals dd{margin:6px 0 0;font-weight:700;font-size:15px}
+@media(max-width:680px){.about-layout{grid-template-columns:1fr;gap:24px}.photo-deck{width:min(92%,345px)}.goals{grid-template-columns:repeat(auto-fit,minmax(min(175px,100%),1fr))}.about-sky{padding:42px 0}.about-sky>.one{left:-8%}}
+@media(prefers-reduced-motion:reduce){.polaroid:hover{transform:rotate(var(--tilt))}}
 </style></head><body><div class="sky" id="top">
 <div class="sprinkles" aria-hidden="true"></div><i class="cloud one"></i><i class="cloud two"></i><i class="cloud three"></i>
 <header class="bar wrap"><a class="brand" href="#top">Phương Bình <small>☁</small></a>
@@ -28,7 +40,27 @@ main section{padding:48px 0;border-bottom:1px solid #d3e3ef}h2{font:700 34px var
 <div class="chips"><span>🛍 Shopify</span><span data-en="✍ Product content">✍ Nội dung sản phẩm</span><span>🎥 Livestream</span><span>📊 Digital Marketing</span></div><div class="actions"><a class="button primary" href="#proj" data-en="View projects">Xem dự án</a><a class="button" href="#about" data-en="About me ↓">Về mình ↓</a></div></div>
 <div class="art"><div class="disc"></div><div class="orbit"></div><span class="initials" aria-hidden="true">PB</span><img class="portrait" src="chan-dung.png" alt="Phương Bình" hidden><span class="tag a">Shopify ✨</span><span class="tag b">Livestream</span><span class="tag c">Digital Marketing ☁</span><i class="cloud"></i></div></div>
 <div class="stats wrap"><div class="stat"><b>2</b><span data-en="Brands featured">Thương hiệu trong portfolio</span></div><div class="stat"><b>3</b><span data-en="Mega Live channels · Dec 8">Kênh Mega Live 8/12</span></div><div class="stat"><b>8</b><span data-en="Scheduled hours · Nov 20 Mega Live">Giờ theo lịch Mega Live 20/11</span></div><div class="stat"><b>2</b><span data-en="Featured projects">Dự án tiêu biểu</span></div></div></div>
-<main class="wrap"><section id="about"><h2 data-en="About me">Về mình</h2><p data-en="My work connects product storytelling, e-commerce and livestreams.">Mình làm nội dung sản phẩm, vận hành website bán hàng và triển khai livestream.</p></section>
+
+<section id="about" class="about-sky" aria-labelledby="about-title">
+  <i class="cloud one" aria-hidden="true"></i><i class="cloud two" aria-hidden="true"></i>
+  <div class="wrap about-layout">
+    <div class="photo-deck">
+      <figure class="polaroid left"><div class="print"><strong>Fuji</strong><img src="gioi_thieu.png" alt="Fuji House" onerror="this.hidden=true"></div><figcaption>Fuji House ✿</figcaption></figure>
+      <figure class="polaroid right"><div class="print"><strong>LIVE</strong><img src="livestream.jpg" alt="Livestream Inochi" onerror="this.hidden=true"></div><figcaption>Livestream ☁</figcaption></figure>
+      <figure class="polaroid middle"><div class="print"><strong>PB</strong><img src="chan-dung.png" alt="Phương Bình" onerror="this.hidden=true"></div><figcaption>Phương Bình</figcaption></figure>
+    </div>
+    <div class="about-copy">
+      <p class="greeting" data-en="About me">Về mình</p>
+      <h2 id="about-title"><span data-en="From the ">Từ </span><em data-en="product page">trang sản phẩm</em><br><span data-en="to the ">đến </span><em data-en="livestream">phiên livestream.</em></h2>
+      <p data-en="At Fuji House and Inochi, I write product content, run the website and follow up on livestream orders. I enjoy seeing which details help customers make a choice.">Ở Fuji House và Inochi, mình viết nội dung sản phẩm, vận hành website và theo dõi đơn sau mỗi phiên live. Mình thích tìm hiểu chi tiết nào giúp khách dễ chọn mua hơn.</p>
+      <dl class="goals">
+        <div><dt data-en="Short-term goal">Mục tiêu ngắn hạn</dt><dd data-en="Improve product content and measure the results of each livestream.">Cải thiện nội dung sản phẩm và đo lường kết quả từng phiên live.</dd></div>
+        <div><dt data-en="Long-term goal">Mục tiêu dài hạn</dt><dd data-en="Grow into a digital marketing specialist in e-commerce.">Phát triển thành chuyên viên Digital Marketing trong lĩnh vực thương mại điện tử.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+<main class="wrap">
 <section id="experience"><h2 data-en="Experience">Kinh nghiệm</h2><p data-en="At Fuji House, I manage the Shopify store and content for personalized drinkware.">Tại Fuji House, mình phụ trách website Shopify và nội dung cho dòng bình giữ nhiệt khắc tên.</p></section>
 <section id="activities"><h2 data-en="Activities">Hoạt động</h2><p data-en="I help run Inochi livestream campaigns and track confirmed orders after each session.">Mình triển khai các chương trình livestream Inochi và theo dõi số đơn xác nhận sau mỗi phiên.</p></section>
 <section id="proj"><h2 data-en="Projects">Dự án</h2><p><strong>Website Fuji House</strong> · <a href="https://fujihouse.vn" data-en="Visit the store">Xem website</a></p><p><strong>Mega Live Inochi</strong> · <span data-en="Campaign content and livestream operations.">Nội dung chương trình và vận hành phiên live.</span></p></section>
